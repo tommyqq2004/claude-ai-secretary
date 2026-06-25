@@ -1,0 +1,11 @@
+{
+  "name": "ai-secretary",
+  "description": "東霖 AI 秘書班：一鍵整你嘅 AI 秘書記憶庫，同 step by step 駁 Cloudflare 整網站上線",
+  "version": "1.0.0",
+  "author": {
+    "name": "東霖"
+  },
+  "homepage": "https://ai.tunglamlee.com/class",
+  "repository": "https://github.com/tommyqq2004/claude-ai-secretary",
+  "license": "MIT"
+}

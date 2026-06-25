@@ -1,0 +1,16 @@
+{
+  "name": "ai-secretary-marketplace",
+  "owner": {
+    "name": "東霖",
+    "email": "tommyqq2004@gmail.com"
+  },
+  "description": "東霖 AI 秘書班 skills（AI 秘書 + Cloudflare 設定）",
+  "plugins": [
+    {
+      "name": "ai-secretary",
+      "source": "./",
+      "description": "AI 秘書 + Cloudflare 設定 skills",
+      "version": "1.0.0"
+    }
+  ]
+}
